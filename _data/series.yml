@@ -8,3 +8,5 @@
 #   description: "한 줄 설명 (선택)"
 dns-root:
   name: "DNS의 뿌리를 찾아서"
+auth:
+  name: "인증과 인가를 찾아서"
